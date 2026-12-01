@@ -2,36 +2,35 @@ import 'package:flutter/material.dart';
 
 class ResponsiveLayout extends StatelessWidget {
   final Widget mobile;
-  final Widget? tablet;
+  final Widget tablet;
   final Widget desktop;
 
   const ResponsiveLayout({
     super.key,
     required this.mobile,
-    this.tablet,
+    required this.tablet,
     required this.desktop,
   });
 
-  // Common standard breakpoints
+  // Breakpoints helper methods
   static bool isMobile(BuildContext context) =>
-      MediaQuery.sizeOf(context).width < 600;
+      MediaQuery.of(context).size.width < 600;
 
   static bool isTablet(BuildContext context) =>
-      MediaQuery.sizeOf(context).width >= 600 &&
-          MediaQuery.sizeOf(context).width < 1200;
+      MediaQuery.of(context).size.width >= 600 &&
+      MediaQuery.of(context).size.width < 1100;
 
   static bool isDesktop(BuildContext context) =>
-      MediaQuery.sizeOf(context).width >= 1200;
+      MediaQuery.of(context).size.width >= 1100;
 
   @override
   Widget build(BuildContext context) {
     return LayoutBuilder(
       builder: (context, constraints) {
-        if (constraints.maxWidth >= 1200) {
+        if (constraints.maxWidth >= 1100) {
           return desktop;
         } else if (constraints.maxWidth >= 600) {
-          // Fall back to mobile if tablet layout isn't supplied
-          return tablet ?? mobile;
+          return tablet;
         } else {
           return mobile;
         }

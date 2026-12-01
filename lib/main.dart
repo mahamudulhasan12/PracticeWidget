@@ -1,44 +1,28 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:grid_view_practrice/responsive%20desing/first_screen.dart';
-import 'package:grid_view_practrice/view/getx/get_homepage.dart';
-import 'package:grid_view_practrice/view/local%20stroge/home_screen.dart';
-
+import 'responsive desing/first_screen.dart';
 
 void main() {
   runApp(const MyApp());
 }
 
-class MyApp extends StatefulWidget {
+class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
   @override
-  State<MyApp> createState() => _MyAppState();
-}
-
-class _MyAppState extends State<MyApp> {
-  // ThemeMode _themeMode =ThemeMode.light;
-  // // void _toggleTheme(){
-  // //   setState(() {
-  // //     _themeMode =_themeMode ==ThemeMode.light ?ThemeMode.dark :ThemeMode.light ;
-  // //   });
-  // // }
-  @override
-
   Widget build(BuildContext context) {
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
+      title: 'Responsive Design Practice',
       theme: ThemeData(
-        brightness: Brightness.light
+        brightness: Brightness.light,
+        useMaterial3: true,
       ),
       darkTheme: ThemeData(
-        brightness: Brightness.dark
+        brightness: Brightness.dark,
+        useMaterial3: true,
       ),
-      // themeMode:_themeMode,
-      home: FirstScreen(),
+      home: const FirstScreen(),
     );
   }
 }
-
-
-
