@@ -13,7 +13,7 @@ class _GoogleMapState extends State<GoogleMap> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: AppText(text:"Google Map use"),
+        title: AppText(text:"Google Map"),
       ),
     );
   }
