@@ -16,7 +16,7 @@ class _GoogleMapState extends State<GoogleMap> {
         title: AppText(text:"Google Implement"),
       ),
       body: Center(
-        child: AppText(text: "Show this map"),
+        child: AppText(text: "Task google map sumporno kora"),
       ),
     );
   }
