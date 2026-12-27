@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:grid_view_practrice/agent_link/agent_screen.dart';
 import 'package:grid_view_practrice/google_map/google_map.dart';
+import 'package:grid_view_practrice/hello/hello.dart';
 import 'responsive desing/first_screen.dart';
 
 void main() {
@@ -24,7 +25,7 @@ class MyApp extends StatelessWidget {
         brightness: Brightness.dark,
         useMaterial3: true,
       ),
-      home: GoogleMap(),
+      home: Hello(),
     );
   }
 }
